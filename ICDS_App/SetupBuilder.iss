@@ -4,7 +4,7 @@
 
 #define MyAppName "ICDS AutoDesk"
 #ifndef MyAppVersion
-  #define MyAppVersion "4.2.3"
+  #define MyAppVersion "4.3.0"
 #endif
 #define MyAppPublisher "Muhammad Noukhez"
 #define MyAppCompany "CodeX404 Solutions"

@@ -603,9 +603,9 @@ def Report_Generator_py(file_path, folder_location):
 
     for col in columns_with_last_value:
         if col in temp_sheet.columns:
-            # Get the last non-zero value in the column
-            last_value = temp_sheet[col][temp_sheet[col] != 0].iloc[-1]
-            totals[col] = last_value
+            # Get the last non-zero value in the column (0.0 if all rows are zero/exhausted)
+            non_zero = temp_sheet[col][temp_sheet[col] != 0]
+            totals[col] = non_zero.iloc[-1] if not non_zero.empty else 0.0
 
     # Create the "Total" row
     totals_row = pd.DataFrame([totals], columns=columns_to_sum)

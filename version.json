@@ -1,8 +1,8 @@
 {
-  "version": "4.2.3",
+  "version": "4.3.0",
   "name": "ICDS AutoDesk",
   "release_url": "https://github.com/mnoukhej/ICDS/releases/latest",
-  "download_url": "https://github.com/mnoukhej/ICDS/releases/latest/download/ICDSAutoDesk_Setup_v4.2.3.exe",
-  "changelog": "ICDS AutoDesk v4.2.3: Rebuild with Python 3.11 for universal Windows DLL compatibility, enable default Administrator elevation, and resolve Inno Setup configuration."
+  "download_url": "https://github.com/mnoukhej/ICDS/releases/latest/download/ICDSAutoDesk_Setup_v4.3.0.exe",
+  "changelog": "ICDS AutoDesk v4.3.0: Fix 'single positional indexer is out-of-bounds' crash when any food item has no non-zero balance rows (e.g., depleted or below-day-1 opening stock)."
 }
 
